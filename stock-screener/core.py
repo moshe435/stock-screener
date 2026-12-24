@@ -12,6 +12,9 @@ import yfinance as yf
 
 
 def load_rules(path="rules.yaml"):
+    import os
+    if not os.path.isabs(path):
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), path)
     with open(path, encoding="utf-8") as f:
         return yaml.safe_load(f)
 
