@@ -1,0 +1,13 @@
+# משקיעים לעקוב אחריהם (דוחות 13F ב-SEC). CIK הוא מזהה הגוף ב-SEC.
+# חשוב: הרץ  python tracker.py --check  כדי לוודא שכל CIK אכן שייך לגוף הנכון, לפני שמסתמכים עליו.
+sec_user_agent: "Your Name your@email.com"   # SEC דורש לזהות את עצמך - החלף לפרטים שלך
+
+managers:
+  - {name: "Berkshire Hathaway",      cik: 1067983}
+  - {name: "Pershing Square",         cik: 1336528}
+  - {name: "Baupost Group",           cik: 1061768}
+  - {name: "Third Point",             cik: 1040273}
+  - {name: "Greenlight Capital",      cik: 1079114}
+  - {name: "Duquesne Family Office",  cik: 1536411}
+  - {name: "Himalaya Capital",        cik: 1709323}
+  - {name: "Bridgewater Associates",  cik: 1350694}

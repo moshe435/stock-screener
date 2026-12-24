@@ -1,0 +1,34 @@
+# ===== הכללים שלך - ערוך כאן (אפשר גם לשנות בלוח הבקרה) =====
+# מחק שורה או כתוב null כדי לבטל כלל.
+
+# רשימת המניות לסריקה (סיומת .TA = בורסת תל אביב). זו נקודת פתיחה - כדאי לאמת ולהרחיב.
+tickers: [TEVA.TA, ICL.TA, NICE.TA, LUMI.TA, POLI.TA, DSCT.TA, MZTF.TA, FIBI.TA,
+          ESLT.TA, NVMI.TA, CAMT.TA, TSEM.TA, AZRG.TA, AMOT.TA, MGDL.TA, HARL.TA,
+          PHOE.TA, ORA.TA, STRS.TA, SAE.TA, ELAL.TA, ENLT.TA, BEZQ.TA, PTNR.TA,
+          CEL.TA, MTRX.TA, ALHE.TA, DLEKG.TA, ONE.TA, FTAL.TA]
+
+benchmark: "^TA125.TA"
+
+# ענפים לפי הסיווג של Yahoo (באנגלית), למשל: Technology, Financial Services, Energy, Real Estate,
+# Healthcare, Industrials, Utilities, Communication Services, Basic Materials
+# רשימה ריקה = כל הענפים
+filters:
+  sectors: []
+  min_market_cap_m: 1000        # שווי שוק מינימלי (במיליונים)
+  max_pe: 25                    # מכפיל רווח מקסימלי
+  max_debt_to_equity_pct: 150   # חוב להון באחוזים
+  min_revenue_growth_pct: 0     # צמיחה בהכנסות מינימלית (%)
+  max_volatility_pct: 45        # תנודתיות שנתית מקסימלית (%)
+  min_avg_daily_value_m: 2      # מחזור יומי ממוצע מינימלי (במיליונים)
+  require_above_sma200: false   # רק מניות מעל ממוצע 200 יום
+  min_rsi: null
+  max_rsi: 75                   # לא לרדוף אחרי מניות שנמצאות ב"קניית יתר"
+
+# מה לעשות כשחסר נתון (Yahoo לא תמיד מחזיק הכל): false = לא פוסלים, true = פוסלים
+strict_missing: false
+
+# משקלי הציון (סכום 1)
+weights:
+  criteria: 0.4
+  momentum: 0.35
+  trend: 0.25
